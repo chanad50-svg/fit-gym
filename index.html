@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastFit Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="icon" href="icon.png.jpg">
+</head>
+<body>
+
+<!--------------HEADER------------>
+
+
+    <header class="header">
+        <div class="header_container">
+            <div class="header_icon">
+                <img src="pesa.png" alt="gym pesa" class="icon_item">
+            </div>
+            <div class="header_letters">
+                <h3>FastFit Gym</h3>
+                <p>Tu mejor versión te espera</p>
+            </div>
+        </div>
+        <a class="header_link caja--padre" href="#venir">Reserva tu clase</a>
+    </header>
+    
+<!--------------HEADER END------------>
+
+
+<!--------------MAIN------------>
+
+    <main class="main">
+        <div class="presentacion ">
+            <h1>Transforma tu Vida con FastFit Gym</h1>
+            <p>Elige tu clase favorita y comienza tu viaje fitness hoy</p>
+        </div>
+        <div class="navbar_container">
+            <h2>Nuestras Clases</h2>
+            <p>decuento del 5% si son 2 personas o más, descuento del 10% si son 4 personas o más, no te pierdas estas increibles ofertas</p>
+            <section class="navbar_main">
+                <a class="article_container btn--enlaces" href="#venir" data-servicio="yoga">
+                    <div class="img_container">
+                        <img src="yoga.avif" class="img_item">
+                    </div>
+                    <div class="items_article">
+                    <h5 class="sub_titulo">Yoga</h5>
+                    <p>Lunes y Miercoles 18:00</p>
+                    <span> $15 / sesión</span>
+                    </div>
+                </a>
+                <a class="article_container btn--enlaces" href="#venir" data-servicio="cardio">
+                    <div class="img_container">
+                        <img src="cardio.png" class="img_item">
+                    </div>
+                    <div class="items_article">
+                    <h5 class="sub_titulo">Cardio</h5>
+                    <p>Martes y Jueves 19:00</p>
+                    <span> $40 / sesión</span>
+                    </div>
+                </a>
+                <a class="article_container btn--enlaces" href="#venir" data-servicio="crossfit">
+                    <div class="img_container">
+                        <img src="crossfit.png" class="img_item">
+                    </div>
+                    <div class="items_article">
+                    <h5 class="sub_titulo">CrossFit</h5>
+                    <p>Lunes a Viernes 07:00</p>
+                    <span> $30 / sesión</span>
+                    </div>
+                </a>
+                <a class="article_container btn--enlaces" href="#venir" data-servicio="spinning">
+                    <div class="img_container">
+                        <img src="spinning.png" class="img_item">
+                    </div>
+                    <div class="items_article">
+                    <h5 class="sub_titulo">Spinning</h5>
+                    <p>Miércoles y Viernes 20:00</p>
+                    <span> $20 / sesión</span>
+                    </div>
+                </a>
+            </section>
+        </div>
+    </main>
+
+<!--------------MAIN END------------>
+
+
+<!--------------FOOTER------------>
+    <footer class="footer" >
+        <form class="form" id="venir"   action="https://formspree.io/f/mgoorrbk"
+  method="POST">
+            <h4 >Reserva tu Clase</h4>
+            <label for="rutina_gym" class="datos_gym">
+                <span class="sub_titulo"> Clase seleccionada</span>
+                <select name="rutina_gym" id="rutina_gym" aria-label="seleccionada una rutina" required>
+                    <option value="" >Seleccione una rutina</option>
+                    <option value="yoga" aria-label="yoga">Yoga</option>
+                    <option value="cardio" aria-label="cardio">Cardio</option>
+                    <option value="crossfit" aria-label="Crossfit">CrossFit</option>
+                    <option value="spinning" aria-label="Spinning">Spinning</option>
+                </select>
+            </label>
+            <label class="datos_personales" for="datos-cliente">
+                <div class="symbols-outlined">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <span class="sub_titulo">Fecha</span>
+                </div>
+                <input type="date" name="fecha" class="input" aria-label="fecha" required>
+                <div class="symbols-outlined">
+                    <span class="material-symbols-outlined">schedule</span>
+                    <span class="sub_titulo">Hora</span>
+                </div>
+                <input type="time" name="hora" class="input" aria-label="hora" required>
+                <div class="symbols-outlined">
+                    <span class="material-symbols-outlined">person</span>
+                    <span class="sub_titulo">Nombre completo</span>
+                    </div>
+                <input type="text" name="nombre" class="input" placeholder="Olivia Park" aria-label="tu nombre" required>
+                <div class="symbols-outlined">
+                    <span class="material-symbols-outlined">mail</span>
+                    <span class="sub_titulo">Email</span>
+                </div>
+                <input type="email" name="email" class="input" placeholder="ejemplo@gmail.com" aria-label="email" required>
+                <div class="symbols-outlined">
+                    <span class="material-symbols-outlined">group</span>
+                    <span class="sub_titulo">Cantidad de participantes (1-5)</span>
+                </div>
+                <input type="number" min="1" max="5" name="numero" class="input" placeholder="(1-5)" aria-label="Cantidad de personas inscritas" required>
+            </label>
+            <div class="cuenta_a_pagar">
+                <p>Precio total:</p>
+            </div>
+            <button type="submit" class="button_ventana">Entendido</button>
+        </form>
+    </footer>
+
+<!--------------FOOTER END------------>
+
+
+<!--------------VENTANA JS------------>
+
+    <div class="ventana_container">
+        <div class="ventana_box">
+            <button  type="button" class="cerrar_ventana cerrar--ventana">X</button>
+            <div class="ventana_items">
+                <span class="material-symbols-outlined icon--verificado">check_circle</span>
+                <span class="sub_titulo">¡Reserva Confirmada!</span>
+                <p> tu clase ha sido reservada</p>
+            </div>
+            <div class="ventana_datos"></div>
+            <div class="cuenta_pagada"></div>
+            <div class="confirmacion_datos"></div>
+            <button type="button" class="boton cerrar--ventana">Entendido</button>
+        </div>
+    </div>
+
+
+
+<!--------------VENTANA JS END------------>
+
+
+
+<script src="code.js"></script>
+
+</body>
+</html>
